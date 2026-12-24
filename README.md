@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on a full-stack project with Next.js 15, NestJS, Redux, and Docker<br>👯 I’m looking to collaborate on open-source projects and real-world web applications<br>🌱 I’m currently learning Next.js, Docker, Node.js, Typescript<br>💬 Ask me about frontend development, React<br>📫 How to reach me: tg(@serega_nag), email(serega_nag@tut.by)
+🔭 I’m currently working on a full-stack project with Next.js 15, NestJS, Redux, and Docker<br>👯 I’m looking to collaborate on open-source projects and real-world web applications<br>🌱 I’m currently learning Next.js, Docker, Node.js, Typescript<br>💬 Ask me about frontend development, React<br>📫 How to reach me: tg(@serega_nag), email(sergei.bebekh@gmail.com)
 
 
 ## 🌐 Socials:
